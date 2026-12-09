@@ -17,6 +17,7 @@ $placeholder_url = get_template_directory_uri() . '/assets/images/home-images-pl
 ?>
 <?php if ($images): ?>
   <div class="home-images">
+    <h2 class="home-images__title">Discover</h2>
     <ul class="home-images__grid">
       <?php foreach ($images as $index => $image): ?>
         <?php $slot = $index + 1; ?>
