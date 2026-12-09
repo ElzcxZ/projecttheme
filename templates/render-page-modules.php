@@ -11,7 +11,11 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
 while (have_rows('page_modules')) : the_row();
 
   $layout = get_row_layout();
-  $full_bleed = in_array($layout, ['hero', 'hero_lore', 'footer_desktop', 'divider'], true);
+  if ($layout === 'footer_desktop') {
+    continue;
+  }
+
+  $full_bleed = in_array($layout, ['hero', 'hero_lore', 'divider', 'divider_normal'], true);
 
   // Section-Optionen 
   $opts = [
@@ -39,11 +43,11 @@ while (have_rows('page_modules')) : the_row();
     case 'divider':
       get_template_part('template-parts/flex/layout', 'divider'); break;
 
+    case 'divider_normal':
+      get_template_part('template-parts/flex/layout', 'divider-normal'); break;
+
     case 'home_images':
       get_template_part('template-parts/flex/layout', 'home-images'); break;
-
-    case 'footer_desktop':
-      get_template_part('template-parts/flex/layout', 'footer-desktop'); break;
 
     case 'hero':
       get_template_part('template-parts/flex/layout', 'hero'); break;

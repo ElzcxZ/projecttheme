@@ -1603,139 +1603,16 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
-                "layout_footer_desktop": {
-                    "key": "layout_footer_desktop",
-                    "name": "footer_desktop",
-                    "label": "Footer - Desktop",
+                "layout_divider": {
+                    "key": "layout_divider",
+                    "name": "divider",
+                    "label": "Divider",
                     "display": "block",
-                    "sub_fields": [
-                        {
-                            "key": "field_footer_desktop_title",
-                            "label": "Titel",
-                            "name": "title",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "",
-                            "required": true,
-                            "conditional_logic": false,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "The Lands Between",
-                            "maxlength": "",
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
-                            "key": "field_footer_desktop_subtitle",
-                            "label": "Untertitel",
-                            "name": "subtitle",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "School project not affiliated with FromSoftware",
-                            "maxlength": "",
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
-                            "key": "field_footer_desktop_explore_heading",
-                            "label": "Navigationstitel",
-                            "name": "explore_heading",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "Explore",
-                            "maxlength": "",
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
-                            "key": "field_footer_desktop_links",
-                            "label": "Navigationslinks",
-                            "name": "links",
-                            "aria-label": "",
-                            "type": "repeater",
-                            "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "layout": "row",
-                            "min": 0,
-                            "max": 0,
-                            "rows_per_page": 20,
-                            "button_label": "Add Link",
-                            "collapsed": "",
-                            "sub_fields": [
-                                {
-                                    "key": "field_footer_desktop_link",
-                                    "label": "Link",
-                                    "name": "link",
-                                    "aria-label": "",
-                                    "type": "link",
-                                    "instructions": "",
-                                    "required": false,
-                                    "conditional_logic": false,
-                                    "wrapper": {
-                                        "width": "",
-                                        "class": "",
-                                        "id": ""
-                                    },
-                                    "return_format": "array",
-                                    "parent_repeater": "field_footer_desktop_links"
-                                }
-                            ],
-                            "acfe_repeater_stylised_button": 0
-                        },
-                        {
-                            "key": "field_footer_desktop_legal_text",
-                            "label": "Copyright-Hinweis",
-                            "name": "legal_text",
-                            "aria-label": "",
-                            "type": "textarea",
-                            "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "rows": 3,
-                            "default_value": "All game images belong to their respective copyright holders, including FromSoftware and Bandai Namco Entertainment.",
-                            "new_lines": "",
-                            "maxlength": "",
-                            "placeholder": "",
-                            "acfe_textarea_code": 0
-                        }
-                    ],
+                    "sub_fields": [],
                     "min": "",
                     "max": "",
                     "acfe_flexible_category": [
-                        "Footer"
+                        "Design-Elemente"
                     ],
                     "acfe_flexible_render_template": false,
                     "acfe_flexible_render_style": false,
@@ -1745,10 +1622,10 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
-                "layout_divider": {
-                    "key": "layout_divider",
-                    "name": "divider",
-                    "label": "Divider",
+                "layout_divider_normal": {
+                    "key": "layout_divider_normal",
+                    "name": "divider_normal",
+                    "label": "Divider - Normal",
                     "display": "block",
                     "sub_fields": [],
                     "min": "",
@@ -1852,5 +1729,5 @@
             "json"
         ]
     },
-    "modified": 1796812653
+    "modified": 1796840165
 }

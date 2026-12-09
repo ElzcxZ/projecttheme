@@ -6,6 +6,7 @@
 :root {
   --theme-color-primary:#1a1a1d;
   --theme-color-secondary: #E6DFD0;
+  --theme-color-secondary-hover: #D2CBBE;
   --theme-color-body: #1a1a1d;
   --theme-transition: all 0.3s ease-in-out;
 

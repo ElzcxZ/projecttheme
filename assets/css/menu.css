@@ -17,18 +17,38 @@
   gap: 20px;
 }
 
-#site-navigation .main-menu li a:hover,
-#menu-footer li a:hover {
-  color: var(--theme-color-primary);
-  transition: color 0.3s ease-in-out;
+#site-navigation .main-menu li > a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out;
 }
 
-#menu-footer {
-  list-style: none;
-  display: flex;
-  padding: 0;
-  margin: 0;
-  gap: 20px;
+#site-navigation .main-menu li > a:hover,
+#site-navigation .main-menu li > a:focus-visible {
+  color: var(--theme-color-secondary-hover);
+}
+
+#site-navigation .main-menu .current-menu-item > a,
+#site-navigation .main-menu .current_page_item > a,
+#site-navigation .main-menu .current-menu-ancestor > a,
+#site-navigation .main-menu .current_page_ancestor > a {
+  width: fit-content;
+  margin-inline: auto;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--theme-color-secondary);
+  color: var(--theme-color-primary);
+}
+
+#site-navigation .main-menu .current-menu-item > a:hover,
+#site-navigation .main-menu .current-menu-item > a:focus-visible,
+#site-navigation .main-menu .current_page_item > a:hover,
+#site-navigation .main-menu .current_page_item > a:focus-visible,
+#site-navigation .main-menu .current-menu-ancestor > a:hover,
+#site-navigation .main-menu .current-menu-ancestor > a:focus-visible,
+#site-navigation .main-menu .current_page_ancestor > a:hover,
+#site-navigation .main-menu .current_page_ancestor > a:focus-visible {
+  background-color: var(--theme-color-secondary-hover);
+  color: var(--theme-color-primary);
 }
 
 @media (max-width: 767px) {
@@ -44,7 +64,7 @@
     position: fixed;
     top: 0;
     left: 0;
-    background: white;
+      background: var(--theme-color-primary);
   }
 
   .menu-toggle {

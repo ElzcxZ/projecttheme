@@ -3,6 +3,7 @@
  */
 header {
   background-color: #1A1A1D;
+  color: var(--theme-color-secondary);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -28,12 +29,12 @@ header {
 
 .site-logo {
   display: block;
-  width: min(100%, 180px);
+  width: min(100%, 300px);
   height: auto;
 }
 
 @media (min-width: 767px) {
   .site-logo {
-    width: min(100%, 283px);
+    width: min(100%, 470px);
   }
 }
