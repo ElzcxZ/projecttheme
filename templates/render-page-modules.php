@@ -15,7 +15,7 @@ while (have_rows('page_modules')) : the_row();
     continue;
   }
 
-  $full_bleed = in_array($layout, ['hero', 'hero_lore', 'divider', 'divider_normal'], true);
+  $full_bleed = in_array($layout, ['hero', 'hero_lore', 'hero_world', 'hero_bosses', 'divider', 'divider_normal'], true);
 
   // Section-Optionen 
   $opts = [
@@ -49,11 +49,20 @@ while (have_rows('page_modules')) : the_row();
     case 'home_images':
       get_template_part('template-parts/flex/layout', 'home-images'); break;
 
+    case 'characters_images':
+      get_template_part('template-parts/flex/layout', 'characters-images'); break;
+
     case 'hero':
       get_template_part('template-parts/flex/layout', 'hero'); break;
 
     case 'hero_lore':
       get_template_part('template-parts/flex/layout', 'hero-lore'); break;
+
+    case 'hero_world':
+      get_template_part('template-parts/flex/layout', 'hero-world'); break;
+
+    case 'hero_bosses':
+      get_template_part('template-parts/flex/layout', 'hero-bosses'); break;
 
     case 'intro':
       get_template_part('template-parts/flex/layout', 'intro'); break;
