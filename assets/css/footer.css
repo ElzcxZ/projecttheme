@@ -4,7 +4,7 @@
 footer {
   background-color: var(--theme-color-secondary);
   display: flex;
-  color: #999292;
+  color: #1A1A1D;
 }
 
 footer .footer-content {
