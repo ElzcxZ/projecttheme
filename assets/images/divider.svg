@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1357" height="51.0526" viewBox="0 0 1357 51.0526" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Divider ">
+<line id="Line 26" y1="27.5076" x2="650" y2="27.5076" stroke-width="3" stroke="#E6DFD0"/>
+<line id="Line 29" x1="707" y1="27.5076" x2="1357" y2="27.5076" stroke-width="3" stroke="#E6DFD0"/>
+<g id="Star 56" clip-path="url(#clip0_0_9)">
+<path id="Vector" d="M677.613 3.95976L680.43 22.7105L699.085 25.6201L680.335 28.4377L677.425 47.0929L674.678 28.4131L655.952 25.4326L674.632 22.6853L677.613 3.95976Z" fill="#E6DFD0"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_9">
+<rect width="36.1" height="36.1" fill="white" transform="translate(651.992 25.4153) rotate(-44.7509)"/>
+</clipPath>
+</defs>
+</svg>

@@ -11,12 +11,13 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
 while (have_rows('page_modules')) : the_row();
 
   $layout = get_row_layout();
+  $full_bleed = in_array($layout, ['hero', 'hero_lore', 'footer_desktop', 'divider'], true);
 
   // Section-Optionen 
   $opts = [
     'name'       => $layout,
-    'container'  => $layout === 'hero' ? 'none' : (get_sub_field('container') ?: 'container-lg'),
-    'padding_y'  => $layout === 'hero' ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
+    'container'  => $full_bleed ? 'none' : (get_sub_field('container') ?: 'container-lg'),
+    'padding_y'  => $full_bleed ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
     'bg'         => get_sub_field('background') ?: 'none',
     'id'         => get_sub_field('id-anchor') ?: '',
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
@@ -35,8 +36,20 @@ while (have_rows('page_modules')) : the_row();
   }
 
   switch ($layout) {
+    case 'divider':
+      get_template_part('template-parts/flex/layout', 'divider'); break;
+
+    case 'home_images':
+      get_template_part('template-parts/flex/layout', 'home-images'); break;
+
+    case 'footer_desktop':
+      get_template_part('template-parts/flex/layout', 'footer-desktop'); break;
+
     case 'hero':
       get_template_part('template-parts/flex/layout', 'hero'); break;
+
+    case 'hero_lore':
+      get_template_part('template-parts/flex/layout', 'hero-lore'); break;
 
     case 'intro':
       get_template_part('template-parts/flex/layout', 'intro'); break;

@@ -1,0 +1,58 @@
+<?php
+/**
+ * Home page image cards.
+ * Fields: images (gallery IDs; up to four)
+ */
+
+$gallery_images = get_sub_field('images');
+$use_gallery = is_array($gallery_images) && !empty($gallery_images);
+$sample_images = [
+  'home-images-1.png',
+  'home-images-2.png',
+  'home-images-3.png',
+  'home-images-4.png',
+];
+$images = $use_gallery ? array_slice($gallery_images, 0, 4) : $sample_images;
+$placeholder_url = get_template_directory_uri() . '/assets/images/home-images-placeholder.png';
+?>
+<?php if ($images): ?>
+  <div class="home-images">
+    <ul class="home-images__grid">
+      <?php foreach ($images as $index => $image): ?>
+        <?php $slot = $index + 1; ?>
+        <li class="home-images__item home-images__item--<?php echo esc_attr($slot); ?>">
+          <div class="home-images__card">
+            <?php if ($slot > 1): ?>
+              <div class="home-images__placeholder" aria-hidden="true">
+                <img
+                  src="<?php echo esc_url($placeholder_url); ?>"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+            <?php endif; ?>
+
+            <?php if ($use_gallery): ?>
+              <?php
+              echo wp_get_attachment_image(absint($image), 'large', false, [
+                'class'    => 'home-images__photo home-images__photo--custom',
+                'loading'  => 'lazy',
+                'decoding' => 'async',
+              ]);
+              ?>
+            <?php else: ?>
+              <img
+                class="home-images__photo home-images__photo--sample home-images__photo--sample-<?php echo esc_attr($slot); ?>"
+                src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/' . $image); ?>"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              >
+            <?php endif; ?>
+          </div>
+        </li>
+      <?php endforeach; ?>
+    </ul>
+  </div>
+<?php endif; ?>
