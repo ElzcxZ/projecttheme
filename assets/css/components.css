@@ -271,6 +271,17 @@
   max-width: 16.75rem;
 }
 
+.home-images__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-images__link:focus-visible {
+  outline: 3px solid var(--theme-color-secondary);
+  outline-offset: 6px;
+}
+
 .home-images__card {
   position: relative;
   display: flex;
