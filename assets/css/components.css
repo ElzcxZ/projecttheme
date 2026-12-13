@@ -255,6 +255,21 @@
   text-align: center;
 }
 
+.home-images__divider {
+  margin-top: 2rem;
+}
+
+.home-images__tagline {
+  margin: 2.25rem 1rem 3rem;
+  color: var(--theme-color-secondary);
+  font-family: var(--theme-font-heading);
+  font-size: clamp(1.75rem, 3.3333vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+}
+
 .home-images__grid {
   display: flex;
   flex-wrap: wrap;

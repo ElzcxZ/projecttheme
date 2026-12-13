@@ -78,5 +78,12 @@ $placeholder_url = get_template_directory_uri() . '/assets/images/home-images-pl
         </li>
       <?php endforeach; ?>
     </ul>
+    <img
+      class="divider__image home-images__divider"
+      src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/divider.svg'); ?>"
+      alt=""
+      aria-hidden="true"
+    >
+    <h2 class="home-images__tagline">The Lands between Await, Tarnished</h2>
   </div>
 <?php endif; ?>
