@@ -52,6 +52,9 @@ while (have_rows('page_modules')) : the_row();
     case 'characters_images':
       get_template_part('template-parts/flex/layout', 'characters-images'); break;
 
+    case 'bosses_images':
+      get_template_part('template-parts/flex/layout', 'bosses-images'); break;
+
     case 'hero':
       get_template_part('template-parts/flex/layout', 'hero'); break;
 
@@ -111,6 +114,9 @@ while (have_rows('page_modules')) : the_row();
 
       case 'project_highlight':
       get_template_part('template-parts/flex/layout', 'project-highlight'); break;
+
+      case 'description_world':
+        get_template_part('template-parts/flex/layout', 'description-world'); break;
   }
 
   if (function_exists('section_close')) {

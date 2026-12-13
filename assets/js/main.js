@@ -1,4 +1,6 @@
 import './menu.js';
+import './characters.js';
+import './bosses.js';
 
 class General {
 	constructor() {

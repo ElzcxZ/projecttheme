@@ -1825,6 +1825,262 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_description_world": {
+                    "key": "layout_description_world",
+                    "name": "description_world",
+                    "label": "Description_World ",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_description_world_entries",
+                            "label": "Weltbeschreibungen",
+                            "name": "entries",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "Bis zu vier Orte mit Bild, Überschrift und Beschreibung. Leer lassen, um die Inhalte und Bilder aus dem Design zu verwenden.",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 4,
+                            "rows_per_page": 4,
+                            "button_label": "Ort hinzufügen",
+                            "collapsed": "field_description_world_title",
+                            "sub_fields": [
+                                {
+                                    "key": "field_description_world_image",
+                                    "label": "Bild",
+                                    "name": "image",
+                                    "aria-label": "",
+                                    "type": "image",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "33",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "min_width": 0,
+                                    "min_height": 0,
+                                    "min_size": 0,
+                                    "max_width": 0,
+                                    "max_height": 0,
+                                    "max_size": 0,
+                                    "mime_types": "",
+                                    "uploader": "",
+                                    "acfe_thumbnail": 0,
+                                    "parent_repeater": "field_description_world_entries"
+                                },
+                                {
+                                    "key": "field_description_world_title",
+                                    "label": "Überschrift",
+                                    "name": "title",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "67",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_description_world_entries"
+                                },
+                                {
+                                    "key": "field_description_world_description",
+                                    "label": "Beschreibung",
+                                    "name": "description",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 5,
+                                    "default_value": "",
+                                    "new_lines": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "acfe_textarea_code": 0,
+                                    "parent_repeater": "field_description_world_entries"
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Lore and Characters"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_bosses_images": {
+                    "key": "layout_bosses_images",
+                    "name": "bosses_images",
+                    "label": "Bosses - Images",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_bosses_images_items",
+                            "label": "Bosses",
+                            "name": "bosses",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "Füge bis zu vier Bosses mit Bild, Name und Beschreibung hinzu. Leer lassen, um die Inhalte und Bilder aus dem Design zu verwenden.",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 4,
+                            "rows_per_page": 4,
+                            "button_label": "Boss hinzufügen",
+                            "collapsed": "field_boss_image_name",
+                            "sub_fields": [
+                                {
+                                    "key": "field_boss_image",
+                                    "label": "Kartenbild",
+                                    "name": "image",
+                                    "aria-label": "",
+                                    "type": "image",
+                                    "instructions": "",
+                                    "required": true,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "min_width": 0,
+                                    "min_height": 0,
+                                    "min_size": 0,
+                                    "max_width": 0,
+                                    "max_height": 0,
+                                    "max_size": 0,
+                                    "mime_types": "",
+                                    "uploader": "",
+                                    "acfe_thumbnail": 0,
+                                    "parent_repeater": "field_bosses_images_items"
+                                },
+                                {
+                                    "key": "field_boss_detail_image",
+                                    "label": "Großes Detailbild",
+                                    "name": "detail_image_id",
+                                    "aria-label": "",
+                                    "type": "image",
+                                    "instructions": "Optional. Wenn leer, wird das Kartenbild in der Detailansicht verwendet.",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "min_width": 0,
+                                    "min_height": 0,
+                                    "min_size": 0,
+                                    "max_width": 0,
+                                    "max_height": 0,
+                                    "max_size": 0,
+                                    "mime_types": "",
+                                    "uploader": "",
+                                    "acfe_thumbnail": 0,
+                                    "parent_repeater": "field_bosses_images_items"
+                                },
+                                {
+                                    "key": "field_boss_image_name",
+                                    "label": "Name",
+                                    "name": "name",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": true,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_bosses_images_items"
+                                },
+                                {
+                                    "key": "field_boss_description",
+                                    "label": "Beschreibung",
+                                    "name": "description",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "Wird in der Detailansicht unter dem Bild angezeigt.",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 7,
+                                    "default_value": "",
+                                    "new_lines": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "acfe_textarea_code": 0,
+                                    "parent_repeater": "field_bosses_images_items"
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Lore and Characters"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_characters_images": {
                     "key": "layout_characters_images",
                     "name": "characters_images",
@@ -1900,6 +2156,28 @@
                                     "prepend": "",
                                     "append": "",
                                     "parent_repeater": "field_characters_images_items"
+                                },
+                                {
+                                    "key": "field_character_description",
+                                    "label": "Beschreibung",
+                                    "name": "description",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "Wird in der Detailansicht unter den Charakterkarten angezeigt.",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 5,
+                                    "default_value": "",
+                                    "new_lines": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "acfe_textarea_code": 0,
+                                    "parent_repeater": "field_characters_images_items"
                                 }
                             ]
                         }
@@ -1957,5 +2235,5 @@
             "json"
         ]
     },
-    "modified": 1796845633
+    "modified": 1797166413
 }
